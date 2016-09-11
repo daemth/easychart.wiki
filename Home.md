@@ -1,8 +1,7 @@
 *Easychart is a graphical user interface, built on top of the stunning Highcharts-javascript library.*
 
 
-## Csv data parsing/structure.
-### In order to parse your submitted data correctly it is important to know that:
+## In order to parse your submitted csv-data correctly it is important to know that:
   - columns contain series, the first cell of a column contains the series-name
   - when using categories, the first column contains the category-names (the first cell of the category-column MUST BE EMPTY)
 
