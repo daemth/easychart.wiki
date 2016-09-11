@@ -1,6 +1,4 @@
-## WHAT IS EASYCHART?
-
-Easychart is a graphical user interface, built on top of the stunning Highcharts-javascript library.
+*Easychart is a graphical user interface, built on top of the stunning Highcharts-javascript library.*
 
 
 ## Csv data parsing/structure.
