@@ -1,1 +1,0 @@
-[![Support](https://supporterhq.com/api/b/457908od976fe6w5ijy7a91kn/Easychart)](https://supporterhq.com/support/457908od976fe6w5ijy7a91kn/Easychart)
