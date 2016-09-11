@@ -1,4 +1,3 @@
-## Setup
 ```javascript
 // install dependencies
 npm install
