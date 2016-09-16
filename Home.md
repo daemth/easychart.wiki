@@ -2,8 +2,8 @@
 
 
 ### In order to parse your submitted csv-data correctly it is important to know that:
-  - columns contain series, the first cell of a column contains the series-name
-  - when using categories, the first column contains the category-names (the first cell of the category-column MUST BE EMPTY)
+>   - columns contain series, the first cell of a column contains the series-name
+>   - when using categories, the first column contains the category-names (the first cell of the category-column MUST BE EMPTY)
 
 
 
